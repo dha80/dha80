@@ -57,13 +57,6 @@
 | 🎨 [**Color Palette Generator**](https://github.com/dha80/color-palette-generator) | Random 5-color palettes, click to copy HEX | HTML · CSS · JS |
 | 💼 [**Portfolio**](https://github.com/dha80/my-portfolio) | My personal portfolio website | HTML · CSS · JS |
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dha80&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dha80&layout=compact&hide_border=true&theme=transparent" alt="Top languages">
-</p>
-
 ---
 
 <p align="center">⭐ Thanks for visiting my profile!</p>
