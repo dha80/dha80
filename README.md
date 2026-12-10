@@ -56,6 +56,7 @@
 | 🧠 [**Quiz Game**](https://github.com/dha80/QUIZ-GAME) | Timed quiz with categories and best scores | HTML · CSS · JS | [Live](https://dha80.github.io/QUIZ-GAME/) |
 | 🎨 [**Color Palette Generator**](https://github.com/dha80/color-palette-generator) | Random 5-color palettes, click to copy HEX | HTML · CSS · JS | [Live](https://dha80.github.io/color-palette-generator/) |
 | 💼 [**Portfolio**](https://github.com/dha80/my-portfolio) | My personal portfolio website | HTML · CSS · JS | [Live](https://dha80.github.io/my-portfolio/) |
+
 ---
 
 <p align="center">⭐ Thanks for visiting my profile!</p>
