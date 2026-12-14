@@ -48,7 +48,7 @@
 | Project | Description | Tech | Demo |
 |---|---|---|---|
 | 🏦 [**Bank Alhamad**](https://github.com/dha80/bank-alhamad) | Arabic RTL banking web app built from a Figma design: onboarding, cards, transfers, analytics, dark mode | React · TypeScript · Vite | [Live](https://dha80.github.io/bank-alhamad/) |
-| 🚗 [**Wax Pro**](https://github.com/dha80/wax_pro) | Arabic website for a mobile car wash with packages, live price calculator and booking | PHP · Bootstrap 5 | — |
+| 🚗 [**Wax Pro**](https://github.com/dha80/wax_pro) | Arabic website for a mobile car wash with packages, live price calculator and booking | PHP · Bootstrap 5 | [Live](https://wax-pro.onrender.com/) |
 | 🐦 [**X Clone (Arabic)**](https://github.com/dha80/x) | RTL clone of the X home feed: post, like, retweet, reply, hashtag search | HTML · CSS · JS | [Live](https://dha80.github.io/x/) |
 | ▶️ [**YouTube Clone**](https://github.com/dha80/youtube-clone) | Video grid, category chips, live search, watch dialog, Liked & Watch Later | HTML · CSS · JS | [Live](https://dha80.github.io/youtube-clone/) |
 | 🎮 [**LUGX Gaming Store**](https://github.com/dha80/logx) | Responsive gaming store landing page with live search | HTML · CSS · JS | [Live](https://dha80.github.io/logx/) |
